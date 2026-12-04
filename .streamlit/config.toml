@@ -1,0 +1,14 @@
+# Look and feel of the Streamlit app: white, quiet, serif (like a journal page).
+[theme]
+base = "light"
+primaryColor = "#1f3a5f"              # deep navy for buttons and links
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f6f7f9"
+textColor = "#1a1a1a"
+font = "serif"                         # Streamlit's built-in Source Serif (bundled, works offline)
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,13 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Personal data: your topics, ratings and reading history stay on your machine
+user_profile.json
+
+# Large local-only data: raw API downloads and old corpus backups
+data/raw/
+data/papers_before_cleaning.csv
+data/papers_v1_all.csv

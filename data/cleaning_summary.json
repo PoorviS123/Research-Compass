@@ -1,0 +1,40 @@
+{
+  "before": 24953,
+  "after": 21116,
+  "removed": 3837,
+  "removed_by_reason": {
+    "access: bronze (no license, often needs login)": 2953,
+    "title: foreign function words": 687,
+    "title: not English (detector + vocabulary)": 135,
+    "title: non-Latin script": 43,
+    "abstract: not English": 19
+  },
+  "papers_per_field_after": {
+    "Neuroscience": 874,
+    "Dentistry": 867,
+    "Biochemistry, Genetics and Molecular Biology": 865,
+    "Medicine": 848,
+    "Chemical Engineering": 847,
+    "Pharmacology, Toxicology and Pharmaceutics": 845,
+    "Computer Science": 842,
+    "Energy": 842,
+    "Environmental Science": 833,
+    "Psychology": 831,
+    "Agricultural and Biological Sciences": 828,
+    "Immunology and Microbiology": 827,
+    "Nursing": 825,
+    "Materials Science": 820,
+    "Engineering": 814,
+    "Health Professions": 814,
+    "Decision Sciences": 812,
+    "Economics, Econometrics and Finance": 801,
+    "Chemistry": 796,
+    "Social Sciences": 769,
+    "Mathematics": 769,
+    "Veterinary": 767,
+    "Earth and Planetary Sciences": 762,
+    "Arts and Humanities": 755,
+    "Physics and Astronomy": 745,
+    "Business, Management and Accounting": 718
+  }
+}

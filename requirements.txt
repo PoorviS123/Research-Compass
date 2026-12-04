@@ -1,0 +1,6 @@
+requests>=2.31
+pandas>=2.0
+scikit-learn>=1.4
+nltk>=3.8
+streamlit>=1.50
+lingua-language-detector>=2.0
